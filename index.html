@@ -3,203 +3,51 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Маникюр, брови, ресницы — мастера и модели в Мурино и Новом Девяткино | Telegram Mini App</title>
+  <title>Маникюр, брови, ресницы — мастера и модели в Мурино и Новом Девяткино | Murino Beauty</title>
   <meta name="description" content="Каталог бьюти-мастеров и моделей в Мурино и Новом Девяткино: маникюр, педикюр, брови, ресницы, уход. Рейтинги, свободные окошки и запись прямо в Telegram без регистрации." />
   <meta name="keywords" content="маникюр Мурино, брови Мурино, ресницы Мурино, маникюр Новое Девяткино, брови Новое Девяткино, ресницы Новое Девяткино, бьюти мастера Мурино, модели Мурино, педикюр Мурино, наращивание ресниц Девяткино" />
   <meta property="og:title" content="Маникюр, брови, ресницы — мастера и модели в Мурино и Новом Девяткино" />
   <meta property="og:description" content="Каталог мастеров, свободные окошки, рейтинги и бонусы за выполненные записи — всё в одном Telegram Mini App." />
   <meta property="og:type" content="website" />
   <style>
-    :root {
-      --bg: #0f0d14;
-      --surface: #181421;
-      --surface-2: #221c2e;
-      --text: #f7f4fb;
-      --muted: #b3a7c7;
-      --accent: #e879f9;
-      --accent-2: #a855f7;
-      --border: rgba(255, 255, 255, 0.08);
-      --radius: 20px;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
-      background:
-        radial-gradient(circle at 15% 10%, rgba(168, 85, 247, 0.22), transparent 40%),
-        radial-gradient(circle at 85% 20%, rgba(232, 121, 249, 0.16), transparent 35%),
-        var(--bg);
-      color: var(--text);
-      line-height: 1.55;
-      min-height: 100vh;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 1040px;
-      margin: 0 auto;
-      padding: 24px 20px 64px;
-    }
-
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 8px 0 40px;
-      gap: 16px;
-    }
-
-    .logo {
-      font-weight: 800;
-      font-size: 1.05rem;
-      letter-spacing: 0.02em;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .logo-dot {
-      width: 12px;
-      height: 12px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      box-shadow: 0 0 18px rgba(232, 121, 249, 0.7);
-    }
-
-    .hero {
-      text-align: center;
-      padding: 24px 0 56px;
-      max-width: 760px;
-      margin: 0 auto;
-    }
-
-    .badge {
-      display: inline-block;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: rgba(232, 121, 249, 0.12);
-      border: 1px solid rgba(232, 121, 249, 0.28);
-      color: #f5d0fe;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 20px;
-    }
-
-    h1 {
-      font-size: clamp(2rem, 5vw, 3.2rem);
-      line-height: 1.15;
-      font-weight: 800;
-      margin-bottom: 18px;
-      letter-spacing: -0.02em;
-    }
-
-    .hero p {
-      font-size: 1.08rem;
-      color: var(--muted);
-      margin-bottom: 30px;
-    }
-
-    .cta-wrap {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .btn-primary {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      color: #140a1f;
-      text-decoration: none;
-      font-weight: 800;
-      font-size: 1.05rem;
-      padding: 16px 32px;
-      border-radius: 16px;
-      box-shadow: 0 12px 32px rgba(168, 85, 247, 0.35);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 16px 38px rgba(232, 121, 249, 0.45);
-    }
-
-    .cta-note {
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-
-    .features {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px;
-      margin-bottom: 64px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 22px;
-    }
-
-    .card h3 {
-      font-size: 1.05rem;
-      margin-bottom: 8px;
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 0.94rem;
-    }
-
-    .bottom-cta {
-      background: linear-gradient(135deg, rgba(168, 85, 247, 0.18), rgba(232, 121, 249, 0.12));
-      border: 1px solid rgba(232, 121, 249, 0.25);
-      border-radius: 28px;
-      padding: 40px 24px;
-      text-align: center;
-    }
-
-    .bottom-cta h2 {
-      font-size: 1.7rem;
-      margin-bottom: 12px;
-    }
-
-    .bottom-cta p {
-      color: var(--muted);
-      max-width: 560px;
-      margin: 0 auto 24px;
-    }
-
-    footer {
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.85rem;
-      margin-top: 48px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
-    }
-
-    @media (max-width: 600px) {
-      header {
-        padding-bottom: 24px;
-      }
-      .btn-primary {
-        width: 100%;
-      }
-    }
+    :root { --bg:#0f0d14; --surface:#181421; --surface-2:#221c2e; --text:#f7f4fb; --muted:#b3a7c7; --accent:#e879f9; --accent-2:#a855f7; --border:rgba(255,255,255,.08); --radius:20px; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Arial,sans-serif; background:radial-gradient(circle at 15% 10%,rgba(168,85,247,.22),transparent 40%),radial-gradient(circle at 85% 20%,rgba(232,121,249,.16),transparent 35%),var(--bg); color:var(--text); line-height:1.55; min-height:100vh; }
+    .container { width:100%; max-width:1040px; margin:0 auto; padding:24px 20px 64px; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:8px 0 32px; gap:16px; flex-wrap:wrap; }
+    .logo { font-weight:800; font-size:1.05rem; letter-spacing:.02em; display:flex; align-items:center; gap:10px; }
+    .logo-dot { width:12px; height:12px; border-radius:50%; background:linear-gradient(135deg,var(--accent),var(--accent-2)); box-shadow:0 0 18px rgba(232,121,249,.7); }
+    .hero { text-align:center; padding:24px 0 32px; max-width:760px; margin:0 auto; }
+    .badge { display:inline-block; padding:6px 14px; border-radius:999px; background:rgba(232,121,249,.12); border:1px solid rgba(232,121,249,.28); color:#f5d0fe; font-size:.85rem; font-weight:600; margin-bottom:20px; }
+    h1 { font-size:clamp(2rem,5vw,3rem); line-height:1.15; font-weight:800; margin-bottom:16px; letter-spacing:-.02em; }
+    h2 { font-size:1.35rem; margin:28px 0 12px; }
+    h3 { font-size:1.05rem; margin-bottom:8px; }
+    p { color:var(--muted); margin-bottom:14px; }
+    .hero p { font-size:1.05rem; }
+    .cta-wrap { display:flex; flex-direction:column; align-items:center; gap:12px; margin-top:24px; }
+    .btn-primary { display:inline-flex; align-items:center; justify-content:center; gap:10px; background:linear-gradient(135deg,var(--accent),var(--accent-2)); color:#140a1f; text-decoration:none; font-weight:800; font-size:1.02rem; padding:15px 30px; border-radius:16px; box-shadow:0 12px 32px rgba(168,85,247,.35); transition:transform .2s ease,box-shadow .2s ease; }
+    .btn-primary:hover { transform:translateY(-2px); box-shadow:0 16px 38px rgba(232,121,249,.45); }
+    .cta-note { font-size:.88rem; color:var(--muted); }
+    .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin-bottom:32px; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:22px; }
+    .card p { font-size:.94rem; margin-bottom:0; }
+    /* Tabs */
+    .tabs { display:flex; gap:8px; flex-wrap:wrap; margin:8px 0 20px; }
+    .tab-btn { background:var(--surface); color:var(--muted); border:1px solid var(--border); padding:10px 18px; border-radius:999px; cursor:pointer; font-size:.95rem; font-weight:600; transition:.2s; }
+    .tab-btn:hover { color:var(--text); border-color:rgba(232,121,249,.5); }
+    .tab-btn.active { background:linear-gradient(135deg,var(--accent),var(--accent-2)); color:#140a1f; border-color:transparent; }
+    .tab-panel { display:none; background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:26px; margin-bottom:32px; }
+    .tab-panel.active { display:block; }
+    .tab-panel ul { color:var(--muted); padding-left:20px; margin:10px 0 18px; }
+    .tab-panel li { margin-bottom:6px; }
+    .bottom-cta { background:linear-gradient(135deg,rgba(168,85,247,.18),rgba(232,121,249,.12)); border:1px solid rgba(232,121,249,.25); border-radius:28px; padding:40px 24px; text-align:center; margin-top:8px; }
+    .bottom-cta h2 { margin-top:0; font-size:1.7rem; margin-bottom:12px; }
+    .bottom-cta p { max-width:560px; margin:0 auto 24px; }
+    footer { text-align:center; color:var(--muted); font-size:.85rem; margin-top:48px; padding-top:20px; border-top:1px solid var(--border); }
+    @media (max-width:600px) { header { padding-bottom:20px; } .btn-primary { width:100%; } .tab-btn { padding:8px 14px; font-size:.88rem; } .tab-panel { padding:18px; } }
   </style>
 
-  <!-- JSON-LD: структурированные данные для поисковиков -->
+  <!-- JSON-LD: WebSite + LocalBusiness + FAQPage -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -274,76 +122,133 @@
 <body>
   <div class="container">
     <header>
-      <div class="logo">
-        <span class="logo-dot"></span>
-        <span>Murino Beauty</span>
-      </div>
+      <div class="logo"><span class="logo-dot"></span><span>Murino Beauty</span></div>
     </header>
 
     <section class="hero">
       <div class="badge">Telegram Mini App • Мурино и Новое-Девяткино • Без скачивания</div>
       <h1>Маникюр, брови, ресницы — мастера и модели в Мурино и Новом Девяткино</h1>
       <p>
-        Удобный каталог бьюти-услуг: маникюр и педикюр, брови, ресницы, уход за кожей.
+        Удобный каталог бьюти-услуг в Мурино и Новом Девяткино: маникюр и педикюр, брови, ресницы, уход за кожей.
         Анкеты мастеров, рейтинги, баллы за выполненные записи и быстрый отклик прямо внутри Telegram.
       </p>
       <div class="cta-wrap">
-        <a id="tg-btn-top" class="btn-primary" href="http://t.me/MurinoBeauty_bot/app?startapp=site">
-          Открыть в Telegram
-        </a>
+        <a id="tg-btn-top" class="btn-primary" href="http://t.me/MurinoBeauty_bot/app?startapp=site">Открыть в Telegram</a>
         <span class="cta-note">Без регистрации и паролей — запустится за 1 секунду</span>
       </div>
     </section>
 
+    <h2>Услуги в Мурино и Новом Девяткино</h2>
+    <div class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="manikyur" role="tab" aria-selected="true">Маникюр</button>
+      <button class="tab-btn" data-tab="brovi" role="tab" aria-selected="false">Брови</button>
+      <button class="tab-btn" data-tab="resnicy" role="tab" aria-selected="false">Ресницы</button>
+    </div>
+
+    <section class="tab-panel active" id="tab-manikyur">
+      <h2>Маникюр в Мурино и Новом Девяткино</h2>
+      <p>Мастера маникюра и педикюра в Мурино и Новом Девяткино: прайс, портфолио, свободные окошки и запись в пару тапов.</p>
+      <ul>
+        <li>Маникюр: классический, аппаратный, комбинированный</li>
+        <li>Педикюр: аппаратный, комбинированный</li>
+        <li>Наращивание и укрепление ногтей</li>
+        <li>Дизайн и покрытие гель-лаком</li>
+        <li>Анкеты мастеров с рейтингом и отзывами</li>
+      </ul>
+      <a class="btn-primary tg-tab" data-ref="manikyur" href="http://t.me/MurinoBeauty_bot/app?startapp=manikyur">Открыть мастеров маникюра</a>
+    </section>
+
+    <section class="tab-panel" id="tab-brovi">
+      <h2>Брови в Мурино и Новом Девяткино</h2>
+      <p>Бровисты в Мурино и Новом Девяткино: коррекция, окрашивание, оформление бровей — с рейтингом и отзывами.</p>
+      <ul>
+        <li>Коррекция бровей: воск, пинцет, нить</li>
+        <li>Окрашивание: краска, хна, гель</li>
+        <li>Ламинирование и долговременная укладка</li>
+        <li>Архитектура и оформление бровей</li>
+        <li>Анкеты бровистов с рейтингом и отзывами</li>
+      </ul>
+      <a class="btn-primary tg-tab" data-ref="brovi" href="http://t.me/MurinoBeauty_bot/app?startapp=brovi">Открыть бровистов</a>
+    </section>
+
+    <section class="tab-panel" id="tab-resnicy">
+      <h2>Ресницы в Мурино и Новом Девяткино</h2>
+      <p>Лэшмейкеры в Мурино и Новом Девяткино: наращивание, ламинирование, коррекция ресниц — рядом с домом.</p>
+      <ul>
+        <li>Наращивание ресниц: классика, 2D, 3D, объём</li>
+        <li>Ламинирование и ботокс ресниц</li>
+        <li>Коррекция и снятие ресниц</li>
+        <li>Окрашивание ресниц</li>
+        <li>Анкеты лэшмейкеров с рейтингом и отзывами</li>
+      </ul>
+      <a class="btn-primary tg-tab" data-ref="resnicy" href="http://t.me/MurinoBeauty_bot/app?startapp=resnicy">Открыть лэшмейкеров</a>
+    </section>
+
+    <h2>Почему Murino Beauty</h2>
     <section class="features">
       <div class="card">
-        <h3>Маникюр и педикюр</h3>
-        <p>Мастера маникюра в Мурино и Новом Девяткино: прайс, портфолио, свободные окошки и запись в пару тапов.</p>
-      </div>
-      <div class="card">
-        <h3>Брови и ресницы</h3>
-        <p>Бровисты и лэшмейкеры рядом: коррекция, окрашивание, наращивание ресниц — с рейтингом и отзывами.</p>
-      </div>
-      <div class="card">
         <h3>Кабинет мастера</h3>
-        <p>Добавляйте услуги, прайс, портфолио и свободные окошки — клиенты и модели находят вас сами.</p>
+        <p>Добавляйте услуги, прайс, портфолио и свободные окошки — клиенты и модели из Мурино и Девяткино находят вас сами.</p>
+      </div>
+      <div class="card">
+        <h3>Рейтинг и отзывы</h3>
+        <p>Подтверждённые записи формируют живой рейтинг, повышая доверие к проверенным мастерам.</p>
       </div>
       <div class="card">
         <h3>Баллы и VIP-бусты</h3>
         <p>Получайте баллы за выполненные услуги и используйте их для продвижения своей анкеты.</p>
       </div>
+      <div class="card">
+        <h3>Удобный поиск</h3>
+        <p>Фильтрация по услугам и быстрый отклик в пару тапов — ничего лишнего и без спама.</p>
+      </div>
     </section>
 
     <section class="bottom-cta">
       <h2>Готовы попробовать?</h2>
-      <p>
-        Откройте приложение в Telegram, чтобы найти мастера маникюра, бровей или ресниц
-        в Мурино и Новом Девяткино — или разместить своё объявление.
-      </p>
-      <a id="tg-btn-bottom" class="btn-primary" href="http://t.me/MurinoBeauty_bot/app?startapp=site">
-        Запустить Mini App
-      </a>
+      <p>Откройте приложение в Telegram, чтобы найти мастера маникюра, бровей или ресниц в Мурино и Новом Девяткино — или разместить своё объявление.</p>
+      <a id="tg-btn-bottom" class="btn-primary" href="http://t.me/MurinoBeauty_bot/app?startapp=site">Запустить Mini App</a>
     </section>
 
-    <footer>
-      © 2026 Murino Beauty • Работает внутри Telegram • Мурино и Новое-Девяткино
-    </footer>
+    <footer>© 2026 Murino Beauty • Работает внутри Telegram • Мурино и Новое-Девяткино</footer>
   </div>
 
   <script>
     (function () {
       const BASE_TG_URL = "http://t.me/MurinoBeauty_bot/app";
       const DEFAULT_SOURCE = "murino";
-
       const params = new URLSearchParams(window.location.search);
       const rawRef = params.get("ref") || params.get("startapp") || DEFAULT_SOURCE;
-
       const safeRef = rawRef.replace(/[^a-zA-Z0-9_-]/g, "").slice(0, 64) || DEFAULT_SOURCE;
       const finalUrl = `${BASE_TG_URL}?startapp=${safeRef}`;
 
+      // Верхняя и нижняя кнопки — используют ref из URL
       ["tg-btn-top", "tg-btn-bottom"].forEach((id) => {
         const el = document.getElementById(id);
         if (el) el.href = finalUrl;
+      });
+
+      // Кнопки во вкладках — используют свою метку (manikyur/brovi/resnicy),
+      // но если в URL есть ref — он имеет приоритет
+      document.querySelectorAll(".tg-tab").forEach((el) => {
+        const localRef = el.getAttribute("data-ref");
+        const ref = params.get("ref") || params.get("startapp") || localRef;
+        const safe = ref.replace(/[^a-zA-Z0-9_-]/g, "").slice(0, 64) || localRef;
+        el.href = `${BASE_TG_URL}?startapp=${safe}`;
+      });
+
+      // Вкладки
+      const tabs = document.querySelectorAll(".tab-btn");
+      const panels = document.querySelectorAll(".tab-panel");
+      tabs.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const target = btn.getAttribute("data-tab");
+          tabs.forEach((b) => { b.classList.remove("active"); b.setAttribute("aria-selected", "false"); });
+          panels.forEach((p) => p.classList.remove("active"));
+          btn.classList.add("active");
+          btn.setAttribute("aria-selected", "true");
+          document.getElementById("tab-" + target).classList.add("active");
+        });
       });
     })();
   </script>
